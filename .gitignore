@@ -1,0 +1,21 @@
+# Auth credentials - DO NOT COMMIT
+auth.json
+
+# Output files
+*.csv
+hackathon_candidates.csv
+profiles.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
